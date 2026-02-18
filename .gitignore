@@ -1,0 +1,51 @@
+# .gitignore for Blue Horizon AI Concierge
+ 
+# Environment & Secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+ 
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+ 
+# Virtual environments
+.venv/
+venv/
+env/
+.poetry/
+ 
+# Database & Redis
+*.db
+*.sqlite
+dump.rdb
+ 
+# LlamaIndex / Vector store
+storage/
+vector_index/
+ 
+# Build / Distribution
+dist/
+build/
+*.egg-info/
+ 
+# IDE
+.vscode/
+.idea/
+*.suo
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# Logs
+*.log
+logs/
+ 
+# Test cache
+.pytest_cache/
+.coverage
